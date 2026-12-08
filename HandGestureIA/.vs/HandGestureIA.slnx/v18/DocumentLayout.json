@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Progetti\\HandGestureIA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|c:\\progetti\\handgestureia\\handgestureia\\vision\\palmdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|solutionrelative:handgestureia\\vision\\palmdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|c:\\progetti\\handgestureia\\handgestureia\\handgestureia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|solutionrelative:handgestureia\\handgestureia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|c:\\progetti\\handgestureia\\handgestureia\\vision\\handlandmarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|solutionrelative:handgestureia\\vision\\handlandmarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|c:\\progetti\\handgestureia\\handgestureia\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|solutionrelative:handgestureia\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|c:\\progetti\\handgestureia\\handgestureia\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F18796DE-FD68-435A-97A3-EBD6A7D83131}|HandGestureIA\\HandGestureIA.csproj|solutionrelative:handgestureia\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PalmDetector.cs",
+              "DocumentMoniker": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\Vision\\PalmDetector.cs",
+              "RelativeDocumentMoniker": "HandGestureIA\\Vision\\PalmDetector.cs",
+              "ToolTip": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\Vision\\PalmDetector.cs",
+              "RelativeToolTip": "HandGestureIA\\Vision\\PalmDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:27:47.119Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HandLandmarker.cs",
+              "DocumentMoniker": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\Vision\\HandLandmarker.cs",
+              "RelativeDocumentMoniker": "HandGestureIA\\Vision\\HandLandmarker.cs",
+              "ToolTip": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\Vision\\HandLandmarker.cs",
+              "RelativeToolTip": "HandGestureIA\\Vision\\HandLandmarker.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvzMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:25:22.714Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HandGestureIA",
+              "DocumentMoniker": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\HandGestureIA.csproj",
+              "RelativeDocumentMoniker": "HandGestureIA\\HandGestureIA.csproj",
+              "ToolTip": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\HandGestureIA.csproj",
+              "RelativeToolTip": "HandGestureIA\\HandGestureIA.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T11:17:12.907Z",
+              "EditorCaption": "",
+              "OwnerCaption": "HandGestureIA"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "HandGestureIA\\MainWindow.xaml",
+              "ToolTip": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\MainWindow.xaml",
+              "RelativeToolTip": "HandGestureIA\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T15:59:08.46Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HandGestureIA\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Progetti\\HandGestureIA\\HandGestureIA\\MainWindow.xaml.cs",
+              "RelativeToolTip": "HandGestureIA\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:58:58.978Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
